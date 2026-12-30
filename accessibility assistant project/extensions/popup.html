@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture Accessibility Assistant</title>
+  <style>
+    body {
+      width: 320px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      color: #1e293b;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2563eb;
+    }
+
+    button {
+      padding: 12px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #start {
+      background: #16a34a;
+      color: white;
+    }
+
+    #stop {
+      background: #dc2626;
+      color: white;
+    }
+
+    #captions {
+      margin-top: 20px;
+      padding: 15px;
+      background: white;
+      border-radius: 8px;
+      min-height: 70px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>🎓 Lecture Assistant</h2>
+
+  <button id="start">Start Captions</button>
+  <button id="stop">Stop Captions</button>
+
+  <div id="captions">
+    Captions will appear here.
+  </div>
+
+<<script src="popup.js"></script>
+</body>
+</html>

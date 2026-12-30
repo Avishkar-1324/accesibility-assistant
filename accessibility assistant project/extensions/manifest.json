@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Real-Time Lecture Accessibility Assistant",
+  "version": "1.0.0",
+  "description": "An AI-powered assistant for accessible online lectures.",
+  "action": {
+    "default_title": "Lecture Accessibility Assistant",
+    "default_popup": "popup.html"
+  }
+}
